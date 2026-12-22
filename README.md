@@ -1,12 +1,34 @@
 # OpenLine ACE
 
-ACE is an **Audited Conjecture Engine** for moving from anomaly to proof-ready claim.
+How can a mathematical pattern become a result that another person can
+check? The Audited Conjecture Engine (ACE) proposes candidate claims,
+tests them against explicit checks, and prepares the surviving
+bounded claims for further investigation.
 
-ACE does not discover truth. It discovers candidates, attacks them, and turns survivors into proof-ready claims.
+The Ulam Clock Atlas backend has produced a finite proof package for
+400,000 terms of U(2,3), with full greedy-prefix verification and zero
+count mismatches. This is an executable finite computational certificate,
+not a proof of the infinite hidden-clock conjecture.
 
-ACE exists because AI-assisted discovery has a dangerous failure mode: **a wrong frame can still predict**.
+[Verify the U(2,3) certificate](#verify-the-u23-finite-certificate).
 
-The first reference backend is the Ulam Clock Atlas. In the initial Ulam audit, an apparent moving pattern turned out to be a mistuned clock. The corrected frame exposed a collision wall, and the U(2,3) seed has now been promoted to a verified finite computational claim.
+## Current benchmark
+
+`certificates/ulam_23_finite_proof_package/` contains the U(2,3) 400k finite proof package.
+
+Verified status:
+
+- fast metric verification: `finite_certificate_verified`
+- full greedy prefix-rule verification: `full_greedy_prefix_verified`
+- finite prefix: 400,000 Ulam terms
+- last value: 4,449,166
+- counts mismatches: 0
+
+## Research approaches
+
+In the Ulam audit, an apparent moving pattern came from a mistuned clock.
+Correcting the frame exposed a collision wall and led to the finite
+certificate above.
 
 The second backend is experimental: Relational Contract Discovery proposes
 bounded rules from execution traces, attacks them with targeted interventions
@@ -24,18 +46,6 @@ causal probes from the same opaque intervention surface under the same budget;
 the symbolic and learned policies again tie on both accuracy and query cost.
 The synthetic unique-advantage claim is therefore retired. All RCDL experiments
 remain ACE Level 1 and cannot authorize live actions.
-
-## Current benchmark
-
-`certificates/ulam_23_finite_proof_package/` contains the U(2,3) 400k finite proof package.
-
-Verified status:
-
-- fast metric verification: `finite_certificate_verified`
-- full greedy prefix-rule verification: `full_greedy_prefix_verified`
-- finite prefix: 400,000 Ulam terms
-- last value: 4,449,166
-- counts mismatches: 0
 
 ## Repo layout
 
